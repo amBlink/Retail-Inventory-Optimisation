@@ -1,0 +1,1 @@
+CREATE TABLE inventory (sku TEXT PRIMARY KEY, category TEXT NOT NULL, daily_demand INTEGER CHECK(daily_demand>0), lead_days INTEGER CHECK(lead_days>0), buffer_days INTEGER CHECK(buffer_days>=0), on_hand INTEGER CHECK(on_hand>=0), on_order INTEGER CHECK(on_order>=0), unit_cost INTEGER CHECK(unit_cost>0));

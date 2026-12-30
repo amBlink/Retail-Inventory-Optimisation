@@ -1,0 +1,8 @@
+function calc(r){const target=r.daily_demand*(r.lead_days+r.buffer_days),position=r.on_hand+r.on_order;return {...r,target,position,reorder:Math.max(0,target-position),excess:Math.max(0,position-2*target),risk:r.on_hand<r.daily_demand*r.lead_days};}
+function filter(rows,category,risk){return rows.map(calc).filter(r=>(category==='All'||r.category===category)&&(risk==='All'||(risk==='At risk'&&r.risk)||(risk==='Not at risk'&&!r.risk)));}
+function totals(rows){return [rows.length,rows.filter(r=>r.risk).length,rows.reduce((s,r)=>s+r.reorder*r.unit_cost,0),rows.reduce((s,r)=>s+r.excess*r.unit_cost,0)];}
+if(typeof module!=='undefined')module.exports={calc,filter,totals};
+if(typeof document!=='undefined'){
+const money=n=>'₹'+n.toLocaleString('en-IN');const $=id=>document.getElementById(id);
+function render(){const rows=filter(inventory,$('category').value,$('risk').value),t=totals(rows);$('kpis').innerHTML=t.map((n,i)=>`<section><small>${['SKUs','Stockout risk','Reorder budget','Excess value'][i]}</small><strong>${i>1?money(n):n}</strong></section>`).join('');$('bars').innerHTML=['Home','Grocery','Personal care','Stationery'].map(c=>{const group=rows.filter(r=>r.category===c),n=group.filter(r=>r.risk).length;return `<div class="barlabel">${c}<span>${n} / ${group.length}</span></div><div class="track"><i style="width:${group.length?100*n/group.length:0}%"></i></div>`}).join('');$('rows').innerHTML=rows.sort((a,b)=>b.reorder*b.unit_cost-a.reorder*a.unit_cost).map(r=>`<tr><td>${r.sku}</td><td>${r.category}</td><td>${r.on_hand}</td><td>${r.position}</td><td>${r.target}</td><td>${r.reorder}</td><td>${r.risk?'At risk':'—'}</td></tr>`).join('')||'<tr><td colspan="7">No matching SKUs</td></tr>';}
+$('category').onchange=$('risk').onchange=render;render();}

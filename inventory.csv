@@ -1,0 +1,121 @@
+sku,category,daily_demand,lead_days,buffer_days,on_hand,on_order,unit_cost
+SKU-001,Home,12,6,3,317,0,155
+SKU-002,Grocery,6,8,3,193,0,154
+SKU-003,Personal care,4,3,3,65,0,324
+SKU-004,Stationery,8,6,3,6,48,289
+SKU-005,Home,13,8,3,234,0,198
+SKU-006,Grocery,22,3,3,18,0,330
+SKU-007,Personal care,2,5,3,41,10,117
+SKU-008,Stationery,6,4,3,113,0,248
+SKU-009,Home,5,7,3,5,0,329
+SKU-010,Grocery,6,3,3,31,18,282
+SKU-011,Personal care,13,4,3,8,0,199
+SKU-012,Stationery,8,5,3,7,0,69
+SKU-013,Home,9,2,3,75,0,232
+SKU-014,Grocery,17,5,3,394,85,324
+SKU-015,Personal care,13,4,3,48,0,175
+SKU-016,Stationery,21,3,3,82,63,245
+SKU-017,Home,17,6,3,164,0,68
+SKU-018,Grocery,23,8,3,638,184,152
+SKU-019,Personal care,24,7,3,25,0,116
+SKU-020,Stationery,9,5,3,83,45,278
+SKU-021,Home,18,8,3,314,0,158
+SKU-022,Grocery,6,2,3,63,12,259
+SKU-023,Personal care,9,3,3,153,0,128
+SKU-024,Stationery,22,5,3,285,0,237
+SKU-025,Home,10,4,3,96,40,388
+SKU-026,Grocery,12,6,3,248,72,272
+SKU-027,Personal care,2,8,3,52,0,252
+SKU-028,Stationery,11,7,3,290,77,364
+SKU-029,Home,11,7,3,6,0,236
+SKU-030,Grocery,15,2,3,82,0,194
+SKU-031,Personal care,21,8,3,155,0,367
+SKU-032,Stationery,20,6,3,352,120,264
+SKU-033,Home,3,4,3,48,0,310
+SKU-034,Grocery,19,7,3,290,0,398
+SKU-035,Personal care,19,6,3,316,114,350
+SKU-036,Stationery,2,8,3,34,0,184
+SKU-037,Home,15,7,3,444,0,206
+SKU-038,Grocery,20,2,3,289,0,330
+SKU-039,Personal care,17,2,3,130,0,103
+SKU-040,Stationery,17,7,3,465,119,314
+SKU-041,Home,15,5,3,93,0,359
+SKU-042,Grocery,17,5,3,65,85,85
+SKU-043,Personal care,3,6,3,9,18,398
+SKU-044,Stationery,16,3,3,74,48,106
+SKU-045,Home,8,5,3,192,0,205
+SKU-046,Grocery,6,2,3,61,12,91
+SKU-047,Personal care,6,7,3,39,42,364
+SKU-048,Stationery,2,5,3,32,0,34
+SKU-049,Home,3,4,3,51,0,342
+SKU-050,Grocery,10,8,3,134,80,187
+SKU-051,Personal care,2,7,3,16,0,162
+SKU-052,Stationery,8,8,3,230,0,52
+SKU-053,Home,3,8,3,36,0,308
+SKU-054,Grocery,25,7,3,657,175,373
+SKU-055,Personal care,20,4,3,392,80,47
+SKU-056,Stationery,20,4,3,416,80,137
+SKU-057,Home,12,4,3,110,0,176
+SKU-058,Grocery,8,4,3,152,0,346
+SKU-059,Personal care,4,4,3,30,16,253
+SKU-060,Stationery,8,7,3,173,0,302
+SKU-061,Home,12,2,3,140,0,246
+SKU-062,Grocery,20,6,3,307,0,300
+SKU-063,Personal care,18,6,3,484,108,239
+SKU-064,Stationery,24,4,3,140,96,399
+SKU-065,Home,4,3,3,35,0,329
+SKU-066,Grocery,4,2,3,54,0,295
+SKU-067,Personal care,4,3,3,14,0,363
+SKU-068,Stationery,4,3,3,21,12,118
+SKU-069,Home,7,7,3,154,0,334
+SKU-070,Grocery,4,3,3,62,0,128
+SKU-071,Personal care,22,5,3,46,110,114
+SKU-072,Stationery,14,8,3,419,0,226
+SKU-073,Home,14,3,3,142,42,160
+SKU-074,Grocery,9,3,3,117,27,327
+SKU-075,Personal care,17,6,3,153,0,122
+SKU-076,Stationery,12,7,3,102,84,107
+SKU-077,Home,9,7,3,84,63,377
+SKU-078,Grocery,11,3,3,140,0,244
+SKU-079,Personal care,15,8,3,184,120,280
+SKU-080,Stationery,20,5,3,37,0,110
+SKU-081,Home,7,8,3,69,0,363
+SKU-082,Grocery,12,4,3,217,48,172
+SKU-083,Personal care,22,8,3,175,0,373
+SKU-084,Stationery,11,2,3,65,0,160
+SKU-085,Home,24,8,3,283,192,61
+SKU-086,Grocery,15,6,3,227,0,285
+SKU-087,Personal care,2,7,3,54,14,28
+SKU-088,Stationery,13,3,3,137,0,263
+SKU-089,Home,20,5,3,476,0,324
+SKU-090,Grocery,22,2,3,263,0,249
+SKU-091,Personal care,15,7,3,118,0,249
+SKU-092,Stationery,13,7,3,16,0,130
+SKU-093,Home,4,2,3,5,0,61
+SKU-094,Grocery,25,2,3,103,0,358
+SKU-095,Personal care,14,8,3,442,0,146
+SKU-096,Stationery,13,2,3,123,0,144
+SKU-097,Home,2,6,3,9,0,158
+SKU-098,Grocery,15,7,3,283,0,53
+SKU-099,Personal care,25,7,3,87,0,125
+SKU-100,Stationery,22,5,3,75,0,105
+SKU-101,Home,4,7,3,45,28,400
+SKU-102,Grocery,18,6,3,430,0,204
+SKU-103,Personal care,11,4,3,129,0,250
+SKU-104,Stationery,7,4,3,125,0,38
+SKU-105,Home,18,2,3,26,0,213
+SKU-106,Grocery,2,6,3,32,0,328
+SKU-107,Personal care,3,2,3,12,6,134
+SKU-108,Stationery,13,8,3,358,104,112
+SKU-109,Home,13,7,3,135,0,91
+SKU-110,Grocery,11,8,3,297,88,119
+SKU-111,Personal care,14,5,3,93,70,97
+SKU-112,Stationery,24,5,3,421,120,107
+SKU-113,Home,11,8,3,329,0,29
+SKU-114,Grocery,18,7,3,452,126,206
+SKU-115,Personal care,16,5,3,34,0,227
+SKU-116,Stationery,25,4,3,256,100,363
+SKU-117,Home,9,4,3,89,0,228
+SKU-118,Grocery,9,2,3,15,0,340
+SKU-119,Personal care,9,3,3,6,0,350
+SKU-120,Stationery,18,3,3,208,54,321
